@@ -1,10 +1,10 @@
-# ICU Patient Deterioration Prediction
+# 🏥 ICU Patient Deterioration Prediction
 
 A machine learning prototype that uses vital signs from the first 6 hours of an ICU stay to estimate the probability of in-hospital mortality. It includes a FastAPI backend and a Streamlit dashboard.
 
 > **Disclaimer:** This is an educational project. It is not a medical device or diagnostic tool and must not be used for clinical decisions. The risk categories and reference ranges are not clinically validated.
 
-## Features
+##✨ Features
 
 - Enter up to 20 timed observations and view vital-sign trends
 - Input validation with range checks
@@ -13,7 +13,7 @@ A machine learning prototype that uses vital signs from the first 6 hours of an 
 - Feature importance, confusion matrix, ROC curve and model comparison
 - Downloadable text report
 
-## How it works
+## ⚙️ How It Works
 
 1. Keep observations from minute 0 to 360 of each ICU stay.
 2. For each of 5 vital signs (heart rate, SpO2, respiratory rate, systolic blood pressure, temperature), compute mean, minimum, maximum, standard deviation and last value: 25 features.
@@ -25,7 +25,7 @@ A machine learning prototype that uses vital signs from the first 6 hours of an 
 Streamlit (app.py) --> FastAPI (main.py) --> Random Forest (final_model.pkl)
 ```
 
-## Dataset
+##📂 Dataset
 
 The files in `data/` follow the schema of the [eICU Collaborative Research Database Demo](https://physionet.org/content/eicu-crd-demo/) (de-identified ICU data).
 
@@ -38,7 +38,7 @@ The files in `data/` follow the schema of the [eICU Collaborative Research Datab
 
 Citation: Johnson, A., Pollard, T., Badawi, O., & Raffa, J. (2021). eICU Collaborative Research Database Demo (version 2.0.1). PhysioNet. https://doi.org/10.13026/4mxk-na84
 
-## Results
+##📊 Results
 
 Stratified 80/20 split (465 test stays), median imputation, threshold 0.40.
 
@@ -131,3 +131,4 @@ The response contains `prediction`, `prediction_label`, `probability_of_expired`
 ## Author
 
 **Sai Veera Poojitha Palla** · [GitHub](https://github.com/poojitha1743) 
+⭐ If you find this project useful, don't forget to give it a star!
